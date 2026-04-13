@@ -1,0 +1,38 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+        <Nullable>enable</Nullable>
+        <IsPackable>false</IsPackable>
+        <OutputType>Exe</OutputType>
+        <FileVersion>0.0.1</FileVersion>
+        <AssemblyName>LinuxDhcp</AssemblyName>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <NeutralLanguage>en-US</NeutralLanguage>
+        <AssemblyVersion>0.0.1</AssemblyVersion>
+        <TargetFramework>net10.0</TargetFramework>
+        <SatelliteResourceLanguages>en-US</SatelliteResourceLanguages>
+        <IsTrimmable>false</IsTrimmable>
+        <LangVersion>14</LangVersion>
+    </PropertyGroup>
+
+    <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+        <WarningLevel>8</WarningLevel>
+        <DebugType>embedded</DebugType>
+        <DebugSymbols>true</DebugSymbols>
+
+        <TrimMode>partial</TrimMode>
+        <PublishRelease>true</PublishRelease>
+        <PublishTrimmed>true</PublishTrimmed>
+        <PublishSingleFile>true</PublishSingleFile>
+        <PublishReadyToRun>true</PublishReadyToRun>
+
+        <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
+        <IncludeAllContentForSelfExtract>true</IncludeAllContentForSelfExtract>
+        <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+        <NoWarn>1701;1702;IL2104;IL2026</NoWarn>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <PackageReference Include="PacketDotNet" Version="1.4.8" />
+      <PackageReference Include="SharpPcap" Version="6.3.1" />
+    </ItemGroup>
+</Project>
